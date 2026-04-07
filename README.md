@@ -6,7 +6,7 @@ Desarrollo de un flujo de trabajo integral y automatizado para la obtención,
 limpieza y estructuración de datos de clientes de una empresa de e-commerce.
 
 El proyecto abarca desde la generación de datos sintéticos hasta la exportación  
-de datasets listos para procesos de Business Intelligence, asegurando calidad,  
+de datasets listos, asegurando calidad,  
 consistencia y trazabilidad en cada etapa del procesamiento.
 
 ---
