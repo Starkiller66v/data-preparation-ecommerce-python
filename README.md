@@ -1,6 +1,7 @@
 # Caso de Estudio: Preparación y Limpieza de Datos con Python
 
 ## Descripción del Proyecto
+## Por Alejandro González
 
 Desarrollo de un flujo de trabajo integral y automatizado para la obtención,  
 limpieza y estructuración de datos de clientes de una empresa de e-commerce.
